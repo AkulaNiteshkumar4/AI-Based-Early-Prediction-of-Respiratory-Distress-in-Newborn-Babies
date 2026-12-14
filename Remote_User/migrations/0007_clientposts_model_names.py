@@ -9,11 +9,5 @@ class Migration(migrations.Migration):
         ('Remote_User', '0006_review_model'),
     ]
 
-    operations = [
-        migrations.AddField(
-            model_name='clientposts_model',
-            name='uname',
-            field=models.CharField(default='', max_length=50),
-            preserve_default=False,
-        ),
-    ]
+    # `uname` is already created by 0002 and is later removed by 0008.
+    operations = []
